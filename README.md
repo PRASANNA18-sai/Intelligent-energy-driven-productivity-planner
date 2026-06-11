@@ -2,38 +2,29 @@
 
 ## Project Overview
 
-The Intelligent Energy-Driven Productivity Planner is an AI-inspired web application designed to help users plan their work more effectively based on their energy levels rather than only time management.
-
-The system analyzes factors such as sleep duration, stress level, mood, and work/study hours to estimate productivity levels and provide intelligent task recommendations.
+The **Intelligent Energy-Driven Productivity Planner** is an AI-powered productivity and wellness platform that helps users plan their work based on their energy levels instead of only time. The system analyzes factors such as sleep, stress, mood, and workload to generate intelligent recommendations and reduce burnout risk.
 
 ---
 
-## Problem Statement
+## Objectives
 
-Many students and professionals schedule tasks without considering their mental and physical energy levels. This often leads to reduced productivity, stress, and burnout.
-
-This project aims to provide smarter productivity planning through intelligent decision-making and energy-based task recommendations.
+* Improve productivity using energy-aware planning.
+* Reduce burnout through intelligent task recommendations.
+* Promote mental wellness and balanced workloads.
+* Demonstrate Artificial Intelligence concepts in a real-world application.
 
 ---
 
 ## Features
 
-* Multi-page responsive web application
-* Energy level estimation
-* Burnout risk analysis
-* Productivity recommendations
-* Rule-based AI logic
-* User-friendly dashboard
-* Live cloud deployment
-
----
-
-## AI Concepts Used
-
-* Rule-Based Expert System
-* Probabilistic Reasoning
-* Intelligent Decision Making
-* Energy Evaluation Logic
+* Energy Level Estimation
+* Burnout Risk Prediction
+* Smart Task Recommendations
+* Explainable AI Recommendations
+* Productivity and Efficiency Analysis
+* Goal-Based Intelligent Decision Making
+* Dynamic User Interaction
+* Responsive Multi-Page Website
 
 ---
 
@@ -47,46 +38,140 @@ This project aims to provide smarter productivity planning through intelligent d
 
 ### Backend
 
-* Python Flask
-
-### Database
-
-* SQLite
+* Python
+* Flask
 
 ### Deployment
 
+* GitHub
 * Railway
 
-### Version Control
+---
 
-* GitHub
+## AI Concepts Implemented
+
+### CO1
+
+* Knowledge Representation
+
+### CO2
+
+* Rule-Based Expert System
+* Forward Chaining
+
+### CO3
+
+* Search Techniques
+* Heuristic Evaluation
+
+### CO4
+
+* Probabilistic Reasoning
+
+### CO5
+
+* Intelligent Decision Making
+* Goal-Based Agent
+* Utility Function
+
+### CO6
+
+* Hybrid Architecture
+* Explainable AI
+* Performance Analysis
+* Learning Component
 
 ---
 
 ## System Workflow
 
 User Inputs
-→ Energy Analysis
-→ Rule-Based AI Logic
-→ Burnout Evaluation
-→ Productivity Recommendation
-→ Smart Planning
+↓
+Knowledge Representation
+↓
+Rule-Based System
+↓
+Forward Chaining
+↓
+Search Techniques
+↓
+Heuristic Evaluation
+↓
+Probabilistic Reasoning
+↓
+Decision Engine
+↓
+Explainable AI
+↓
+Performance Analysis
+↓
+Final Recommendation
+
+---
+
+## Input Parameters
+
+* Sleep Hours
+* Stress Level
+* Work Hours
+* Mood Level
+
+---
+
+## Output Parameters
+
+* Energy Percentage
+* Burnout Risk
+* Productivity Score
+* Confidence Level
+* Best Task Recommendation
+* Task Avoidance Suggestions
+* Intelligent Explanation
 
 ---
 
 ## Project Structure
 
 ```text
-templates/
-static/
-app.py
-logic.py
-requirements.txt
+project/
+│
+├── templates/
+│   ├── home.html
+│   ├── insights.html
+│   ├── analysis.html
+│   ├── workflow.html
+│   └── about.html
+│
+├── static/
+│   ├── style.css
+│   ├── script.js
+│
+├── app.py
+├── logic.py
+├── requirements.txt
+└── README.md
 ```
 
 ---
 
-## Deployment Link
+## Future Scope
+
+* Machine Learning Integration
+* Cloud Database Support
+* Wearable Device Integration
+* Natural Language Processing
+* Personalized Productivity Models
+* Real-Time Analytics Dashboard
+
+---
+
+## Authors
+
+Developed as a B.Tech Artificial Intelligence Project.
+
+---
+
+## Live Website
 
 https://intelligent-energy-driven-productivity-planner-production-568b.up.railway.app/
 
@@ -95,19 +180,3 @@ https://intelligent-energy-driven-productivity-planner-production-568b.up.railwa
 ## GitHub Repository
 
 https://github.com/PRASANNA18-sai/Intelligent-energy-driven-productivity-planner
-
----
-
-## Future Scope
-
-* Machine Learning Integration
-* Personalized Productivity Analytics
-* Task History Tracking
-* Wearable Device Integration
-* Advanced AI Recommendations
-
----
-
-## Conclusion
-
-This project demonstrates how intelligent reasoning and energy-aware planning can help users improve productivity, reduce burnout, and make better daily decisions.
